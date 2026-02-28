@@ -1,0 +1,68 @@
+
+
+body {
+    display: grid;
+    place-content: center;
+    place-items: center;
+    margin: 2em;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 {
+  font-size: 3em;
+  letter-spacing: .6em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.5em;
+  padding-bottom: 1em;
+  text-decoration: underline;
+}
+
+#mainLeft {
+        border-right: 1px solid lightgray;
+}
+user agent stylesheet
+article {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+main {
+  display: block;
+  margin-top: 3em;
+  display: grid;
+  grid-template-columns: 40% 60%;
+}
+
+  header {
+    text-align: center;
+    margin: auto 2em;
+    display: grid;
+    grid-auto-flow: column;
+    place-items: center;
+    gap: 1rem;
+    position: relative;
+  }
+
+    section {
+    margin: auto 1em 4em 2em;
+  }
+
+  #mainLeft {
+    border-right: 1px solid lightgray;
+  }
+
+.resume-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 2px solid #000000;
+}
+
+  h1:hover+#photo-container .resume-photo {
+    display: block;
+  }
